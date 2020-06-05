@@ -1,6 +1,6 @@
-**The salon department owns the information:**
+**The Food Ordering Service department owns the information:**
 
-_about Goods_: product's code, description, amount in stock, price of one item;
+_about Products_: product's code, description, amount in stock, price of one item;
 
 _about manufacturers of current product_: manufacturer's description, product's code;
 
